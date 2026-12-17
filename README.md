@@ -12,6 +12,7 @@
   <a href="https://github.com/RasterMind/urban-heat-atlas">GitHub Repository</a>
 </p>
 
+![Urban Heat Atlas Dashboard](assets/dashboard.png)
 ---
 
 ## Overview
